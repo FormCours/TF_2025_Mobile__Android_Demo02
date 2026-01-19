@@ -31,6 +31,10 @@ class MainActivity : AppCompatActivity() {
 
         // Listener pour les boutons du menu
         binding.btnMainPref.setOnClickListener { v -> openUpdatePref() }
+        binding.btnMainFile.setOnClickListener {
+            val intent = Intent(this, ExampleFileActivity::class.java)
+            startActivity(intent)
+        }
 
     }
 

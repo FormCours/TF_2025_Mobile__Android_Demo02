@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.DemoPersistence">
         <activity
+            android:name=".ExampleFileActivity"
+            android:exported="false" />
+        <activity
             android:name=".UpdatePrefActivity"
             android:exported="false" />
         <activity
