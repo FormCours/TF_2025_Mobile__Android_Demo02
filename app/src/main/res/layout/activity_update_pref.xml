@@ -36,7 +36,8 @@
         android:layout_marginBottom="@dimen/spacer"
         android:autofillHints="emailAddress"
         android:hint="@string/placeholder_email"
-        android:inputType="textEmailAddress" />
+        android:inputType="textEmailAddress"
+        android:imeOptions="actionDone"/>
 
     <TextView
         android:layout_width="match_parent"
@@ -50,7 +51,8 @@
         android:layout_height="wrap_content"
         android:layout_marginBottom="@dimen/spacer"
         android:importantForAutofill="no"
-        android:inputType="number" />
+        android:inputType="number"
+        android:imeOptions="actionDone" />
 
     <TextView
         android:layout_width="wrap_content"
