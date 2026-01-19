@@ -42,7 +42,7 @@ class UpdatePrefActivity : AppCompatActivity(), View.OnClickListener {
 
         // Lecture des données pour les afficher
         binding.etUpdateEmail.setText(pref.getString("Email", ""))
-        binding.etUpdateNumber.setText(pref.getString("Number", ""))
+        binding.etUpdateNumber.setText(pref.getInt("Number", 0).toString())
         binding.ckUpdateSpam.isChecked = pref.getBoolean("Spam", false)
     }
 
@@ -56,7 +56,7 @@ class UpdatePrefActivity : AppCompatActivity(), View.OnClickListener {
             // Modification des préférences → Editor
             pref.edit()
                 .putString("Email", binding.etUpdateEmail.text.toString())
-                .putFloat("Number", binding.etUpdateNumber.text.toString().toFloat())
+                .putInt("Number", binding.etUpdateNumber.text.toString().toInt())
                 .putBoolean("Spam", binding.ckUpdateSpam.isChecked)
                 .apply()
 
