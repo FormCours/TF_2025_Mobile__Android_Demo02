@@ -6,4 +6,6 @@
     <string name="label_nb">Nombre préféré:</string>
     <string name="label_newsletter">Newsletter :</string>
     <string name="newsletter_text_info">Accepter les newsletters</string>
+    <string name="btn_save">Enregister</string>
+    <string name="btn_cancel">Annuler</string>
 </resources>
