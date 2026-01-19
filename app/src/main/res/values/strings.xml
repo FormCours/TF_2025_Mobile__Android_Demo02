@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DemoPersistence</string>
+    <string name="title_update_pref">Modifier les prefs</string>
+    <string name="label_email">Courriel :</string>
+    <string name="placeholder_email">email@domain.be</string>
+    <string name="label_nb">Nombre préféré:</string>
+    <string name="label_newsletter">Newsletter :</string>
+    <string name="newsletter_text_info">Accepter les newsletters</string>
+</resources>
