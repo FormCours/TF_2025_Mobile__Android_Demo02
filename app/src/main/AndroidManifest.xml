@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.DemoPersistence">
         <activity
+            android:name=".DataStoreActivity"
+            android:exported="false" />
+        <activity
             android:name=".ExampleFileActivity"
             android:exported="false" />
         <activity

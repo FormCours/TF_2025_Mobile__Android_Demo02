@@ -10,4 +10,7 @@
     <string name="btn_cancel">Annuler</string>
     <string name="btn_manu_pref">Update preference</string>
     <string name="title_main">Demo 02</string>
+    <string name="title_datastore">Exemple DataStore</string>
+    <string name="hint_datastore">Données du datastore</string>
+    <string name="btn_load">CHARGER !</string>
 </resources>
