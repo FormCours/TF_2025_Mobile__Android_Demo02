@@ -35,6 +35,10 @@ class MainActivity : AppCompatActivity() {
             val intent = Intent(this, ExampleFileActivity::class.java)
             startActivity(intent)
         }
+        binding.btnMainDatastore.setOnClickListener {
+            val intent = Intent(this, DataStoreActivity::class.java)
+            startActivity(intent)
+        }
 
     }
 

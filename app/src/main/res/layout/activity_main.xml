@@ -41,4 +41,14 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btn_main_pref" />
 
+    <Button
+        android:id="@+id/btn_main_datastore"
+        android:layout_width="169dp"
+        android:layout_height="95dp"
+        android:layout_marginTop="76dp"
+        android:backgroundTint="#E91E63"
+        android:text="DataStore"
+        app:layout_constraintStart_toEndOf="@+id/btn_main_pref"
+        app:layout_constraintTop_toBottomOf="@+id/btn_main_file" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
